@@ -1,0 +1,18 @@
+/**
+ * GoalkeeperTest class to test Goalkeeper-specific attributes.
+ */
+public class GoalkeeperTest {
+    public static void main(String[] args) {
+
+        Goalkeeper g = new Goalkeeper("Sam", "Turner", 25, 87, 89);
+
+        System.out.println("Initial Diving: " + g.getDiving());
+        System.out.println("Initial Reflexes: " + g.getReflexes());
+
+        // Update attributes
+        g.setDiving(92);
+        g.setReflexes(94);
+
+        System.out.println("Updated Goalkeeper: " + g);
+    }
+}
